@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mainBackground">#2E7D32</color> <!-- Cambiado a un verde representativo de votación -->
+    <color name="disabled">#949292</color>
+    <color name="accentColor">#FFC107</color> <!-- Color ámbar para acentos -->
+</resources>
